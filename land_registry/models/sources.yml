@@ -8,3 +8,5 @@ sources:
     tables:
       - name: pp_2022
         description: "Table containing property sales data"
+      - name: pp_2023
+        description: "test"
