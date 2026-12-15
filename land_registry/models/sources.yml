@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: land_registry
+    description: "Land Registry data source"
+    database: dbt_land_registry
+    schema: source
+    tables:
+      - name: pp_2022
+        description: "Table containing property sales data"
