@@ -7,6 +7,281 @@ sources:
     schema: source
     tables:
       - name: pp_2022
-        description: "Table containing property sales data"
+        columns:
+          - name: transaction_id
+            description: "Unique identifier for each transaction"
+            data_tests:
+              - not_null
+              - unique
+          - name: sale_price
+            description: "The price at which the property was sold"
+            data_tests:
+              - not_null
+          - name: transaction_date
+            description: "The date on which the transaction occurred"
+            data_tests:
+              - not_null
+          - name: postcode
+            description: "The postcode of the property"
+          - name: old_new
+            description: "Indicates whether the property is old or new"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['Y', 'N']
+          - name: free_lease
+            description: "Indicates whether the property is freehold or leasehold"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['F', 'L', 'U']
+          - name: poan
+            description: "Primary addressable object name"
+          - name: soan
+            description: "Secondary addressable object name"
+          - name: street
+            description: "Street name of the property"
+          - name: locality
+            description: "Locality of the property"
+          - name: town_city
+            description: "Town or city of the property"
+          - name: district
+            description: "District of the property"
+          - name: county
+            description: "County of the property"
+          - name: ppd_category_type
+            description: "Category type of the property. A value of 'A' indicates a standard residential transaction."
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['A', 'B']
+          - name: record_status
+            description: "Indicates the status of the record - whether it was added, changed or deleted"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['A', 'C', 'D']
+
       - name: pp_2023
-        description: "test"
+        columns:
+          - name: transaction_id
+            description: "Unique identifier for each transaction"
+            data_tests:
+              - not_null
+              - unique
+          - name: sale_price
+            description: "The price at which the property was sold"
+            data_tests:
+              - not_null
+          - name: transaction_date
+            description: "The date on which the transaction occurred"
+            data_tests:
+              - not_null
+          - name: postcode
+            description: "The postcode of the property"
+          - name: old_new
+            description: "Indicates whether the property is old or new"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['Y', 'N']
+          - name: free_lease
+            description: "Indicates whether the property is freehold or leasehold"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['F', 'L', 'U']
+          - name: poan
+            description: "Primary addressable object name"
+          - name: soan
+            description: "Secondary addressable object name"
+          - name: street
+            description: "Street name of the property"
+          - name: locality
+            description: "Locality of the property"
+          - name: town_city
+            description: "Town or city of the property"
+          - name: district
+            description: "District of the property"
+          - name: county
+            description: "County of the property"
+          - name: ppd_category_type
+            description: "Category type of the property. A value of 'A' indicates a standard residential transaction."
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['A', 'B']
+          - name: record_status
+            description: "Indicates the status of the record - whether it was added, changed or deleted"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['A', 'C', 'D']
+
+      - name: pp_2024
+        columns:
+          - name: transaction_id
+            description: "Unique identifier for each transaction"
+            data_tests:
+              - not_null
+              - unique
+          - name: sale_price
+            description: "The price at which the property was sold"
+            data_tests:
+              - not_null
+          - name: transaction_date
+            description: "The date on which the transaction occurred"
+            data_tests:
+              - not_null
+          - name: postcode
+            description: "The postcode of the property"
+          - name: old_new
+            description: "Indicates whether the property is old or new"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['Y', 'N']
+          - name: free_lease
+            description: "Indicates whether the property is freehold or leasehold"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['F', 'L', 'U']
+          - name: poan
+            description: "Primary addressable object name"
+          - name: soan
+            description: "Secondary addressable object name"
+          - name: street
+            description: "Street name of the property"
+          - name: locality
+            description: "Locality of the property"
+          - name: town_city
+            description: "Town or city of the property"
+          - name: district
+            description: "District of the property"
+          - name: county
+            description: "County of the property"
+          - name: ppd_category_type
+            description: "Category type of the property. A value of 'A' indicates a standard residential transaction."
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['A', 'B']
+          - name: record_status
+            description: "Indicates the status of the record - whether it was added, changed or deleted"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['A', 'C', 'D']
+
+      - name: pp_2025
+        columns:
+          - name: transaction_id
+            description: "Unique identifier for each transaction"
+            data_tests:
+              - not_null
+              - unique
+          - name: sale_price
+            description: "The price at which the property was sold"
+            data_tests:
+              - not_null
+          - name: transaction_date
+            description: "The date on which the transaction occurred"
+            data_tests:
+              - not_null
+          - name: postcode
+            description: "The postcode of the property"
+          - name: old_new
+            description: "Indicates whether the property is old or new"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['Y', 'N']
+          - name: free_lease
+            description: "Indicates whether the property is freehold or leasehold"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['F', 'L', 'U']
+          - name: poan
+            description: "Primary addressable object name"
+          - name: soan
+            description: "Secondary addressable object name"
+          - name: street
+            description: "Street name of the property"
+          - name: locality
+            description: "Locality of the property"
+          - name: town_city
+            description: "Town or city of the property"
+          - name: district
+            description: "District of the property"
+          - name: county
+            description: "County of the property"
+          - name: ppd_category_type
+            description: "Category type of the property. A value of 'A' indicates a standard residential transaction."
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['A', 'B']
+          - name: record_status
+            description: "Indicates the status of the record - whether it was added, changed or deleted"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['A', 'C', 'D']
+
+      - name: pp_2026
+        columns:
+          - name: transaction_id
+            description: "Unique identifier for each transaction"
+            data_tests:
+              - not_null
+              - unique
+          - name: sale_price
+            description: "The price at which the property was sold"
+            data_tests:
+              - not_null
+          - name: transaction_date
+            description: "The date on which the transaction occurred"
+            data_tests:
+              - not_null
+          - name: postcode
+            description: "The postcode of the property"
+          - name: old_new
+            description: "Indicates whether the property is old or new"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['Y', 'N']
+          - name: free_lease
+            description: "Indicates whether the property is freehold or leasehold"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['F', 'L', 'U']
+          - name: poan
+            description: "Primary addressable object name"
+          - name: soan
+            description: "Secondary addressable object name"
+          - name: street
+            description: "Street name of the property"
+          - name: locality
+            description: "Locality of the property"
+          - name: town_city
+            description: "Town or city of the property"
+          - name: district
+            description: "District of the property"
+          - name: county
+            description: "County of the property"
+          - name: ppd_category_type
+            description: "Category type of the property. A value of 'A' indicates a standard residential transaction."
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['A', 'B']
+          - name: record_status
+            description: "Indicates the status of the record - whether it was added, changed or deleted"
+            data_tests:
+              - accepted_values:
+                  arguments:
+                    values: ['A', 'C', 'D']
