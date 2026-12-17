@@ -4,7 +4,16 @@ land_registry:
       catalog: dbt_land_registry
       host: "{{env_var('DATABRICKS_HOST')}}"
       http_path: "{{env_var('DATABRICKS_HTTP_PATH')}}"
-      schema: default
+      schema: dev
+      threads: 2
+      token: "{{env_var('DATABRICKS_TOKEN')}}"
+      type: databricks
+
+    prod:
+      catalog: dbt_land_registry
+      host: "{{env_var('DATABRICKS_HOST')}}"
+      http_path: "{{env_var('DATABRICKS_HTTP_PATH')}}"
+      schema: prod
       threads: 2
       token: "{{env_var('DATABRICKS_TOKEN')}}"
       type: databricks
